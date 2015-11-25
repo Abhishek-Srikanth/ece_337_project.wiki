@@ -48,5 +48,5 @@ You DO NOT want to work and commit directly to master branch
 * __Types of merges__
   * Fast forward merge : The start point of your branch is the same as the head of master.
   * 3-way merge : The start point of your branch is not the same as master's head, ie. another team member has updated master
-  # __Examples of both on :__ https://www.atlassian.com/git/tutorials/using-branches/git-merge
-   
+  * __Examples of both on :__ https://www.atlassian.com/git/tutorials/using-branches/git-merge
+  * __Other examples__ : https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
